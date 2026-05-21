@@ -1,0 +1,14 @@
+.venv/
+pivenv/
+stockdata/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+nifty500.csv
+results.csv
+info.txt
+readme.md
+data/
+
+
